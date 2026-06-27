@@ -6,8 +6,8 @@ import os
 
 logger = logging.getLogger(__name__)
 
-A4_WIDTH = 660
-A4_HEIGHT = 933
+A4_WIDTH = 2480
+A4_HEIGHT = 3508
 
 class PDFService:
     @staticmethod
